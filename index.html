@@ -2,11 +2,59 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>To-Do App (Setup)</title>
+  <title>To-Do App (Final)</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background: #f9f9f9;
+    }
+    h1 {
+      color: #333;
+    }
+    #taskInput {
+      padding: 8px;
+      width: 200px;
+    }
+    #addTaskBtn {
+      padding: 8px 12px;
+      margin-left: 5px;
+      cursor: pointer;
+    }
+    #taskList {
+      margin-top: 20px;
+    }
+    .task {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: white;
+      padding: 8px 12px;
+      border-radius: 5px;
+      margin: 5px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+    .task span {
+      flex: 1;
+      cursor: pointer;
+    }
+    .completed {
+      text-decoration: line-through;
+      color: gray;
+    }
+    .task button {
+      margin-left: 10px;
+      cursor: pointer;
+    }
+  </style>
 </head>
 <body>
-  <h1>To-Do App (Console Only)</h1>
-  <p>Open DevTools Console and use <code>addTask("...")</code> or <code>listTasks()</code>.</p>
+  <h1>✅ To-Do App</h1>
+
+  <input type="text" id="taskInput" placeholder="Enter a task" />
+  <button id="addTaskBtn">Add Task</button>
+
+  <div id="taskList"></div>
 
   <script src="app.js"></script>
 </body>
